@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "reason": "Exact redundant archived S4 mirror; not an installed runtime namespace",
+  "historical_paths_preserved_by_byte_identical_retained_source": true,
+  "files": [
+    {
+      "removed": "legacy/third_party/s4/models/baselines/ckconv.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/ckconv.py",
+      "sha256": "c2b718958c7b03f0be89ef82f7708e18bf00ee869a428a8465a0d4cb77f63b40",
+      "bytes": 27548
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/convnext_timm.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/convnext_timm.py",
+      "sha256": "9b4b1f36e2cabeb0bc80117a08be5df777259b1fa112df54f4f2539d566ea96c",
+      "bytes": 66423
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/gru.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/gru.py",
+      "sha256": "e0d3fa3e41a505b07295480beb6dead8dbc38d1bf7f57debc7a8ae4601cd8b29",
+      "bytes": 2091
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/lipschitzrnn.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/lipschitzrnn.py",
+      "sha256": "0934183ea8d5c16163659d3b32e7d7992500be520547d290618c59dd08664ed9",
+      "bytes": 7826
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/lstm.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/lstm.py",
+      "sha256": "434f7bd56be2d822876d0177a64e9db589b28c55ecc89cf46604ebac60f3cb59",
+      "bytes": 2794
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/basic_conv1d.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/basic_conv1d.py",
+      "sha256": "10967bafc0fdcd14280b0e003a7013d07681cf28d50fdcc0d486cdc5dab5f334",
+      "bytes": 13774
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/inception.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/inception.py",
+      "sha256": "582164667f6270980d225313f4f90a0bfbccba0fca19596265e8bac85d9353f6",
+      "bytes": 4566
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/LICENSE",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/LICENSE",
+      "sha256": "59a20b66d5d57178cf9a28cf49380552f8318619feca013fd364bd1b41c6f4ff",
+      "bytes": 35755
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/README.md",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/README.md",
+      "sha256": "f77f220e46faf2f19ba26d9d318f114c1408849fb84247b1b9bed4160f3a87b6",
+      "bytes": 205
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/resnet.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/resnet.py",
+      "sha256": "d2d3699145b0a5105189fc823563573cc60d6f5aa55a16525815c32be37d3f88",
+      "bytes": 10275
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nonaka/xresnet.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/nonaka/xresnet.py",
+      "sha256": "d02832aaf9ddd6f6aeff7f1fceae132a310ef2ceed6d0dd1edf4db66f29d1463",
+      "bytes": 11950
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/nrde.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/nrde.py",
+      "sha256": "e054e4f36d7a7e729d4eb88e9bdf8d75a8be2f431e3e11762a97e055e0670b8f",
+      "bytes": 8938
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/odelstm.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/odelstm.py",
+      "sha256": "88f052926e45de7bcc3acd074cfc11b9bc4d8cb452a5c0266ce93c74fcb67c0c",
+      "bytes": 6146
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/resnet.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/resnet.py",
+      "sha256": "a90da89bc3a33008e01e928c6943267ea492c617b4ffa7e6f782662bb61d8643",
+      "bytes": 1030
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/resnet_timm.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/resnet_timm.py",
+      "sha256": "a17d8b62f681a171c121366c8e6eb6a5d2d7cec696b6b437f034c6b1b4183aa2",
+      "bytes": 71189
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/samplernn.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/samplernn.py",
+      "sha256": "9f37353dcfd303a51c49b4d2c413678dae8f3d55616f45a0370ac2f70400279f",
+      "bytes": 26846
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/transformer.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/transformer.py",
+      "sha256": "a11fb5e42a4a9cca95ecd4999ff46c06ef588c6b833c3bf034366e405ac5f592",
+      "bytes": 39356
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/unicornn.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/unicornn.py",
+      "sha256": "4c6d6168ae7bef7b892c471593edca0df59f16c6ef54153196867c636c9c4f52",
+      "bytes": 13613
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/vit.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/vit.py",
+      "sha256": "1d45715bd8bba340a54a6b5cbb64abc9f00a4c4026931686c2d31e34938eb2c8",
+      "bytes": 4832
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/vit_all.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/vit_all.py",
+      "sha256": "3d68a2acf39bd3e3d122ab31f2ab1e17b65eedb638ed396acdc2c9cdc246d652",
+      "bytes": 20456
+    },
+    {
+      "removed": "legacy/third_party/s4/models/baselines/wavenet.py",
+      "retained": "legacy/third_party/s4/src/models/baselines/wavenet.py",
+      "sha256": "29e440f7f830d20b55d6737f9ee339a7704d66b695b020c7add96f549283bc5b",
+      "bytes": 14466
+    },
+    {
+      "removed": "legacy/third_party/s4/models/functional/cauchy.py",
+      "retained": "legacy/third_party/s4/src/models/functional/cauchy.py",
+      "sha256": "f4f9973f3a2c4b8edfad1096038742b296548f880c8d1f4e16a4e24a1a0775ec",
+      "bytes": 5780
+    },
+    {
+      "removed": "legacy/third_party/s4/models/functional/krylov.py",
+      "retained": "legacy/third_party/s4/src/models/functional/krylov.py",
+      "sha256": "ada93ad275ad926e2dc97e3cf898c24542c71bbae6158a3fdd33f5c03397e87c",
+      "bytes": 5889
+    },
+    {
+      "removed": "legacy/third_party/s4/models/functional/toeplitz.py",
+      "retained": "legacy/third_party/s4/src/models/functional/toeplitz.py",
+      "sha256": "b75ea2e045f929f17dc8ff4c0f075b694bab1fdca3a06cde1bf391410d040db9",
+      "bytes": 6382
+    },
+    {
+      "removed": "legacy/third_party/s4/models/functional/unroll.py",
+      "retained": "legacy/third_party/s4/src/models/functional/unroll.py",
+      "sha256": "18da82b0658ee7b57c10a4555ae82887aa776c86ca01f4995cdd1db0c277a274",
+      "bytes": 12738
+    },
+    {
+      "removed": "legacy/third_party/s4/models/functional/vandermonde.py",
+      "retained": "legacy/third_party/s4/src/models/functional/vandermonde.py",
+      "sha256": "4e9606cf8707772307fa92611cae0718a5f7578aec0627f9f6590348c7d87a30",
+      "bytes": 3747
+    },
+    {
+      "removed": "legacy/third_party/s4/models/hippo/hippo.py",
+      "retained": "legacy/third_party/s4/src/models/hippo/hippo.py",
+      "sha256": "cdec19fda98dff998e7541fb06336491585316f2978e7c057dd70ad7a347d5d0",
+      "bytes": 10929
+    },
+    {
+      "removed": "legacy/third_party/s4/models/hippo/transition.py",
+      "retained": "legacy/third_party/s4/src/models/hippo/transition.py",
+      "sha256": "2c26b28a74bb3d10c07d4e62e609c9f98f86105cadc98cd786905b367706c630",
+      "bytes": 24301
+    },
+    {
+      "removed": "legacy/third_party/s4/models/hippo/visualizations.py",
+      "retained": "legacy/third_party/s4/src/models/hippo/visualizations.py",
+      "sha256": "9de59f6705beee8f31f0e389209d67e90f7506cb63394eddf938c594a7cd1b66",
+      "bytes": 17570
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/__init__.py",
+      "retained": "legacy/third_party/s4/src/models/nn/__init__.py",
+      "sha256": "bc7bbab08c9c1e03f32c8c7ff92560ca7be5a4ee776f6391ab86e14a5bae9473",
+      "bytes": 183
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/activation.py",
+      "retained": "legacy/third_party/s4/src/models/nn/activation.py",
+      "sha256": "19f001a8958dce76dfa13a9cee05f6f910e251e6b5615251c9b84df84cc9d2b0",
+      "bytes": 2919
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/adaptive_softmax.py",
+      "retained": "legacy/third_party/s4/src/models/nn/adaptive_softmax.py",
+      "sha256": "ece7e34cde3366ce1254eb96829ec8aae2e6295183caf6c80e02f4a9d2bead60",
+      "bytes": 16844
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/dropout.py",
+      "retained": "legacy/third_party/s4/src/models/nn/dropout.py",
+      "sha256": "6cc929fad0388500df74c4655386f0542dfba7a4d8600db14a581d74d20b8b17",
+      "bytes": 3632
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/dxt.py",
+      "retained": "legacy/third_party/s4/src/models/nn/dxt.py",
+      "sha256": "bb36f95a24d3a949df533bafb79b46e1faf7f07993075876bfaf9655ad15cb39",
+      "bytes": 4949
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/expm32.py",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/expm32.py",
+      "sha256": "0762675354cbe01cca80487536dba24554b692ea6296c2e7a4620bbf2cab54e3",
+      "bytes": 8489
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/initialization.py",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/initialization.py",
+      "sha256": "1aa3ea4a81aadf0766b56743a39ed9960d8ffbdc59d9896979ce44fcddf93828",
+      "bytes": 1909
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/orthogonal.py",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/orthogonal.py",
+      "sha256": "1cfc724c31921b11f9f12d3e1cf04dd73ae913601c7456f932b006178675b4f0",
+      "bytes": 3260
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/parametrization.py",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/parametrization.py",
+      "sha256": "2a6bb6256b0cb466f5df2db482765ddee412956ac008e53ed405a219b2671e23",
+      "bytes": 5096
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/README.md",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/README.md",
+      "sha256": "073c97dcee56324184127a271a9e908f9ca4603902d8d610c29f041695b1a8f0",
+      "bytes": 172
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/exprnn/trivializations.py",
+      "retained": "legacy/third_party/s4/src/models/nn/exprnn/trivializations.py",
+      "sha256": "44c109602378fa796978e66516aec7c66638c863ecb4a29473b827a63a961105",
+      "bytes": 559
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/gate.py",
+      "retained": "legacy/third_party/s4/src/models/nn/gate.py",
+      "sha256": "dd0125588ffd07fbfd18e8be45dfde6f8fcd0a6c8e625fa925e45d3eec613976",
+      "bytes": 5059
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/initialization.py",
+      "retained": "legacy/third_party/s4/src/models/nn/initialization.py",
+      "sha256": "e46cf6e802246bd00b4eed54962b1e9bceddaf4a060e2a2043d3dbc56c60e06d",
+      "bytes": 3218
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/linear.py",
+      "retained": "legacy/third_party/s4/src/models/nn/linear.py",
+      "sha256": "a3c2755ed3310c761e997d217b301bdacb8373595911f563730f04a781e086f5",
+      "bytes": 3599
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/normalization.py",
+      "retained": "legacy/third_party/s4/src/models/nn/normalization.py",
+      "sha256": "07d2399ee245b74c8f7cce95775e4a64a86c5fe0b3a5dec419794323cd10412c",
+      "bytes": 5693
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/orthogonal.py",
+      "retained": "legacy/third_party/s4/src/models/nn/orthogonal.py",
+      "sha256": "978b569151055831f0d5331393e29cb9ca1ecaa89a2b5d2c58f9c3ec2f22e8db",
+      "bytes": 1395
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/residual.py",
+      "retained": "legacy/third_party/s4/src/models/nn/residual.py",
+      "sha256": "3eff2d26e7280857f21a73b76043fe06f40616db068f970f76971a7c6815382f",
+      "bytes": 3554
+    },
+    {
+      "removed": "legacy/third_party/s4/models/nn/utils.py",
+      "retained": "legacy/third_party/s4/src/models/nn/utils.py",
+      "sha256": "ec2d39c56fb6a7bd01bee36314965a0e9e5e1f1c79e2fb7779cb7f03ecd52472",
+      "bytes": 3889
+    },
+    {
+      "removed": "legacy/third_party/s4/models/README.md",
+      "retained": "legacy/third_party/s4/src/models/README.md",
+      "sha256": "45ccd1dfd4d2ab7f9a4830f51b588ff27123cc51b613b355133abf8edaf53e08",
+      "bytes": 1954
+    },
+    {
+      "removed": "legacy/third_party/s4/models/s4/README.md",
+      "retained": "legacy/third_party/s4/src/models/s4/README.md",
+      "sha256": "35635c0ae44a055a705ee30f2b1d0064c2afe8ed57dd1207fe93ed6754f0a654",
+      "bytes": 100
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/__init__.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/__init__.py",
+      "sha256": "2dae82eac5b90ed0022508150ea1f616a3aecc0c54419ee12b7d453cfea276fa",
+      "bytes": 52
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/attention/linear.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/attention/linear.py",
+      "sha256": "a95b0267d3c9de2f253317fa90d5e820b7835ffafd511b372f2e987b92817baa",
+      "bytes": 6657
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/attention/mha.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/attention/mha.py",
+      "sha256": "573f27c1e9ef9ca5505ad0a8ece9524689da3b15f578e7feacbe442d419a1b88",
+      "bytes": 5036
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/attention/performer.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/attention/performer.py",
+      "sha256": "89db8038a941c88abd39e1dab11a36692fba327f92d5e85d914db13995e2317f",
+      "bytes": 5777
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/backbones/block.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/backbones/block.py",
+      "sha256": "7cc42690acf45a0a8b9981f8dae38244f418c7e7ee2111701348bc224d62405e",
+      "bytes": 5154
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/backbones/model.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/backbones/model.py",
+      "sha256": "7d0776b002a9a767db1061203e5d7d27c5775b7d12354a2a40ed1d04d416f9c2",
+      "bytes": 6645
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/backbones/sashimi.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/backbones/sashimi.py",
+      "sha256": "1ad8da8d69afddea65d530a3d8f56ba6ee97d9bf53a228df70a2cc6b8cf0c7d0",
+      "bytes": 7943
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/backbones/unet.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/backbones/unet.py",
+      "sha256": "2a8888f62dbc266b2d5f7c0cbe6637715e098a1fac69c651db57883748712c83",
+      "bytes": 6811
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/base.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/base.py",
+      "sha256": "6a2ee7af31b398bf7bdebced4017185ebbd516c9f81d3364e517621c622b8101",
+      "bytes": 5329
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/convs/conv1d.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/convs/conv1d.py",
+      "sha256": "e3e28745820fc04fe6b339f1730de469ea33cd43e8cf4e5e694ba2d0a3bb235b",
+      "bytes": 1365
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/convs/conv2d.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/convs/conv2d.py",
+      "sha256": "2f77716ace26afcf8b6117d43239b0959b2cd6ee18243e98011cf6b23ae12d17",
+      "bytes": 2043
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/kernels/__init__.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/kernels/__init__.py",
+      "sha256": "b802066446692af50cd3013330c707998f47f8c730d9df39aa93fc416cfd7f2e",
+      "bytes": 412
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/kernels/dplr.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/kernels/dplr.py",
+      "sha256": "c6ef77560ff8e843224be631b7b6c4c922bfa1f1804cb6aa8b47e2de607b86fa",
+      "bytes": 7126
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/kernels/fftconv.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/kernels/fftconv.py",
+      "sha256": "f4bed1b06470bd7419a9d2ccebef65c205ad943d053bb241354782cd0121e22c",
+      "bytes": 6789
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/kernels/kernel.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/kernels/kernel.py",
+      "sha256": "8528ba6d74b952e87d17f8a147a1edcbb995d6bf9b91edd2f83587a97c781278",
+      "bytes": 10583
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/kernels/ssm.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/kernels/ssm.py",
+      "sha256": "f1821519e061b29d836ab6ef1b60d4dee13ebbfb72cb37808bdc351b59a8c830",
+      "bytes": 45259
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/ffn.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/ffn.py",
+      "sha256": "8599cf36c7c3c8f28b8f541cffe743cceb0a04b4c6618a82b67c4880ff050f23",
+      "bytes": 1854
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/lssl.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/lssl.py",
+      "sha256": "09eb1c5f4657be803bbf79fa0debfb18808382574cfe5db97cc6953936621152",
+      "bytes": 14775
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/megablock.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/megablock.py",
+      "sha256": "7d6570050329578bb5b9c780894a115aab12ebd06bd4a866c7f41741c32d40dc",
+      "bytes": 24084
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/pool.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/pool.py",
+      "sha256": "3ae58fad38739a0822435282af0413e50c5a60886ebd23b7a90ccc358fe1a11d",
+      "bytes": 15137
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/s4block.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/s4block.py",
+      "sha256": "c50f914050934341138b36863e10737d28a2e3b2010431aa7dcc5a829b4bac87",
+      "bytes": 8282
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/modules/s4nd.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/modules/s4nd.py",
+      "sha256": "b370d258dd2ff8f6a07dd8405fc4354cadbae0589f73c1569294326aeb9ff244",
+      "bytes": 12975
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/README.md",
+      "retained": "legacy/third_party/s4/src/models/sequence/README.md",
+      "sha256": "6c5fabe3645ebbf6026e2cd2a907726bdc7736310753a1ad6de426870794326d",
+      "bytes": 3430
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/__init__.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/__init__.py",
+      "sha256": "b1380a2f06d6a68fcc195f154bfa24fe77b2aca2b10c99a33a2b031b272c7fa6",
+      "bytes": 192
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/__init__.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/__init__.py",
+      "sha256": "33bafd5b4f5b9d34d4b646a249755192081b29d4dfd4c5f247d256a0a83b6df5",
+      "bytes": 29
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/basic.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/basic.py",
+      "sha256": "34a3aadef518c43b5b4440a4d6275573f10a592a09877c644834f42865724f18",
+      "bytes": 6277
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/hippo.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/hippo.py",
+      "sha256": "e4140697361aede46b30b388b753c7a47a4ce8769bc66f6df476ee64d52c9228",
+      "bytes": 3439
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/memory.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/memory.py",
+      "sha256": "09cd708ce505c02dfe4a16683cf39b048f55db5f6987509935e210ce1f5d4a03",
+      "bytes": 9791
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/minimalrnn.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/minimalrnn.py",
+      "sha256": "1b4163a10c4bdbd48578ffe7206f88d64a6187e6a22de3aaddb6521ffaaeef50",
+      "bytes": 2078
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/cells/timestamp.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/cells/timestamp.py",
+      "sha256": "622ccf9b18c952cd7c8529a24e798aca90b6063066454e550ee42145963606f8",
+      "bytes": 4767
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/qrnn.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/qrnn.py",
+      "sha256": "7120307d34e0dbc5e7a430d50d52034d85a43239ebdcf1c81783d6657c049968",
+      "bytes": 9920
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/rnn.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/rnn.py",
+      "sha256": "3b3025bda8e112e3851769fa306277263300d5ce934ef2bc344ed3a3071a1db2",
+      "bytes": 6207
+    },
+    {
+      "removed": "legacy/third_party/s4/models/sequence/rnns/sru.py",
+      "retained": "legacy/third_party/s4/src/models/sequence/rnns/sru.py",
+      "sha256": "d473a9b4ba138e65638b8fd1d47477a03b2f3ffda1c2f00017569b41b6df6036",
+      "bytes": 5072
+    }
+  ]
+}
