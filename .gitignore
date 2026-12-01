@@ -62,6 +62,11 @@
 !/docs/README.md
 !/docs/data_publication_policy.md
 !/docs/offline_edf_workflow.md
+!/docs/repository_maintenance.md
+!/docs/external_onset_pooling_20261109.md
+!/docs/external_onset_pooling_numerical_repair_20261109.md
+!/docs/external_onset_cross_pooling_20261111.md
+!/docs/external_onset_random_seed_20261111.md
 # Proposals and proposal reviews remain private under /docs/*.
 
 # Cohort-bound drivers and report templates embed individual clinical details
@@ -76,6 +81,18 @@
 !/tests/test_publication_guard.py
 !/tests/test_baseline_waveform.py
 !/tests/test_channel_identity.py
+!/tests/test_channel_token_experts.py
+!/tests/test_probability_map.py
+!/tests/test_ictal_windows.py
+!/tests/test_ictal_map.py
+!/tests/test_linear_ndd.py
+!/tests/test_matched_temporal_map.py
+!/tests/test_expanded_temporal_map.py
+!/tests/test_waveform_ssl.py
+!/tests/test_event_representation.py
+!/tests/test_population_ssl.py
+!/tests/test_end_to_end_onset.py
+!/tests/test_divergence_readouts.py
 !/tests/test_cascade.py
 !/tests/test_event_expert.py
 !/tests/test_participation_expert.py
@@ -85,10 +102,22 @@
 !/tests/test_onset_expert.py
 !/tests/test_joint_contrastive.py
 !/tests/test_staged_tissue.py
+!/tests/test_repository_audit.py
+!/tests/test_onset_pooling_controls.py
+!/tests/test_onset_cross_pooling.py
+!/tests/test_onset_random_seed_controls.py
 /tools/*
 !/tools/README.md
 !/tools/audit_repository.py
 !/tools/check_publication.py
+!/tools/run_onset_pooling_controls.py
+!/tools/verify_onset_pooling_controls.py
+!/tools/run_onset_cross_pooling.py
+!/tools/verify_onset_cross_pooling.py
+!/tools/run_onset_random_seed_controls.py
+!/tools/verify_onset_random_seed_controls.py
+!/tools/supervise_onset_random_seed_controls.py
+!/tools/launch_onset_random_seed_controls.ps1
 
 # Individual-level exports accidentally written outside private folders
 **/participants.json

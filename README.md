@@ -38,6 +38,8 @@ per-patient results are treated as private. See the
 |---|---|
 | Call the model from Python or an app | [Package interface](src/seizureprop/README.md) |
 | Browse app design and current boundaries | [Documentation index](docs/README.md) |
+| Understand the experimental full-channel waveform comparison | [Ictal maps and onset targets](src/seizureprop/training/ICTAL_MAP.md) |
+| Isolate the effect of ictal versus onset supervision | [Matched architectures, inputs and targets](src/seizureprop/training/MATCHED_OBJECTIVES.md) |
 | Prepare a local run configuration | [Configuration guide](configs/README.md) |
 | Check a proposed publication | [Maintenance guide](tools/README.md) |
 | Use retained historical work locally | [Notebook guide](notebooks/README.md), [research scripts](scripts/README.md) |

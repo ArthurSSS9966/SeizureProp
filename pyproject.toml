@@ -12,6 +12,7 @@ dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "pandas>=2,<3", "scikit-lear
 [project.optional-dependencies]
 edf = ["mne>=1.5,<2"]
 reports = ["matplotlib>=3.7,<4", "openpyxl>=3.1,<4"]
+sequence = ["transformers==4.49.0"]
 
 [project.scripts]
 seizureprop = "seizureprop.cli:main"
